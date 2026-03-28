@@ -1,0 +1,17 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "My NBC Log Plugin",
+	"Description": "���� 10 ���ȿ� �α� �÷�����",
+	"Category": "Sparta",
+	"CreatedBy": "Eunil",
+	"CanContainContent": true,
+	"Modules": [
+		{
+			"Name": "MySpartaLog",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
